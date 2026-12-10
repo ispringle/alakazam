@@ -40,7 +40,7 @@
                                                      ["acc-promo" "--elevate"]):start))
 
 (local metaX (require "meta-x")) ;; TODO rewrite in Fennel
-(metaX.init meta ctrl (utils.applescript "raycast/open"))
+(metaX.init meta ctrl (fn [] (hs.application.launchOrFocus "Raycast")))
 
 ;; (local hlWin (require "highlightWindow")) ;; TODO rewrite in Fennel
 ;; (hlWin:start)

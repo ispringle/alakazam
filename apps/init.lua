@@ -2,7 +2,7 @@ local activated = hs.application.watcher.activated
 local deactivated = hs.application.watcher.deactivated
 
 local ctrlG = hs.hotkey.new({"ctrl"}, "g", nil, function()
-    local activeApplication = hs.window.focusedWindow():application()
+    local activeApplication = hs.application.frontmostApplication()
     hs.eventtap.keyStroke(nil, "escape", activeApplication)
 end)
 
